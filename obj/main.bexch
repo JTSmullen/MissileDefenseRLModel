@@ -1,0 +1,28 @@
+[GENERATED OBJECT FILE]
+b__main.o
+[PROJECT FILES]
+/home/jotsmullen/Comp435/interceptor.gpr
+20251209202433 1e159c485d72438661d8f698cb6ac132
+[BOUND OBJECT FILES]
+/home/jotsmullen/Comp435/obj/vec3.o
+/home/jotsmullen/Comp435/obj/interceptor.o
+/home/jotsmullen/Comp435/obj/missile.o
+/home/jotsmullen/Comp435/obj/apn.o
+/home/jotsmullen/Comp435/obj/classifier.o
+/home/jotsmullen/Comp435/obj/rl.o
+/home/jotsmullen/Comp435/obj/main.o
+[GENERATED SOURCE FILES]
+b__main.ads
+b__main.adb
+b__main.ali
+[RESULTING OPTIONS]
+-L/home/jotsmullen/Comp435/obj/
+-L/home/jotsmullen/Comp435/obj/
+-L/usr/lib/gcc/x86_64-linux-gnu/13/adalib/
+-shared
+-lgnarl-13
+-lgnat-13
+-lrt
+-lpthread
+-lm
+-ldl

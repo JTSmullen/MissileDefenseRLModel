@@ -1,0 +1,77 @@
+V "GNAT Lib v13"
+A -gnatA
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_FLOATING_POINT
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U vec3%b		vec3.adb		b6ca34ba NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.numerics%s	a-numeri.ads		a-numeri.ali
+W ada.numerics.elementary_functions%s  a-nuelfu.ads  a-nuelfu.ali
+
+U vec3%s		vec3.ads		0e231869 EE NE OO PK
+
+D ada.ads		20240521074738 76789da1 ada%s
+D a-numeri.ads		20240521074738 84bea7a3 ada.numerics%s
+D a-nuelfu.ads		20240521074738 dc1b3a37 ada.numerics.elementary_functions%s
+D a-ngelfu.ads		20240521074738 58d8ffc8 ada.numerics.generic_elementary_functions%s
+D a-unccon.ads		20240521074738 0e9b276f ada.unchecked_conversion%s
+D system.ads		20240521074738 426dafb8 system%s
+D s-exctab.ads		20240521074738 91bef6ef system.exception_table%s
+D s-stalib.ads		20240521074738 1c9580f6 system.standard_library%s
+D vec3.ads		20251209205954 0e231869 vec3%s
+D vec3.adb		20251209222348 64f216e4 vec3%b
+G a e
+G c Z s b [add vec3 4 13 none]
+G c Z s b [sub vec3 5 13 none]
+G c Z s b [scale vec3 6 13 none]
+G c Z s b [dot vec3 7 13 none]
+G c Z s b [cross vec3 8 13 none]
+G c Z s b [norm vec3 9 13 none]
+G c Z s b [unit vec3 10 13 none]
+G c Z s s [vec3IP vec3 3 9 none]
+X 1 ada.ads
+16K9*Ada 20e8 10|1r6 1r45
+X 2 a-numeri.ads
+16K13*Numerics 35e17 10|1r10 1r49
+X 3 a-nuelfu.ads
+18K22*Elementary_Functions[4|39] 10|1w19 1r58
+X 4 a-ngelfu.ads
+53V13*Sqrt{float} 10|34s16[3|18]
+X 9 vec3.ads
+1K9*Vec3 11l5 11e9 10|3b14 47l5 47t9
+2F9*F<short_float> 3r34 6r34 7r38 9r36 10|14r34 19r38 31r36 34r14 38r11
+3R9*Vec3 3e47 4r25 4r38 5r25 5r38 6r24 6r44 7r25 8r27 8r40 9r23 10r23 10r36
+. 10|4r25 4r38 9r25 9r38 14r24 14r44 19r25 24r27 24r40 31r23 37r22 37r35
+3f24*X{2F9} 10|6m15 6r22 6r28 11m15 11r22 11r28 16m15 16r22 21r16 21r22 26m15
+. 27r28 27r34 28r22 28r40
+3f27*Y{2F9} 10|6m31 6r38 6r44 11m31 11r38 11r44 16m29 16r36 21r28 21r34 26r22
+. 26r40 27m15 28r28 28r34
+3f30*Z{2F9} 10|6m47 6r54 6r60 11m47 11r54 11r60 16m43 16r50 21r40 21r46 26r28
+. 26r34 27r22 27r40 28m15
+4V13*Add{3R9} 4>18 4>21 10|4b13 7l8 7t11
+4r18 A{3R9} 10|4b18 6r20 6r36 6r52
+4r21 B{3R9} 10|4b21 6r26 6r42 6r58
+5V13*Sub{3R9} 5>18 5>21 10|9b13 12l8 12t11
+5r18 A{3R9} 10|9b18 11r20 11r36 11r52
+5r21 B{3R9} 10|9b21 11r26 11r42 11r58
+6V13*Scale{3R9} 6>20 6>30 10|14b13 17l8 17t13 44s17
+6r20 V{3R9} 10|14b20 16r20 16r34 16r48
+6f30 S{2F9} 10|14b30 16r26 16r40 16r54
+7V13*Dot{2F9} 7>18 7>21 10|19b13 22l8 22t11 34s27
+7r18 A{3R9} 10|19b18 21r14 21r26 21r38
+7r21 B{3R9} 10|19b21 21r20 21r32 21r44
+8V13*Cross{3R9} 8>20 8>23 10|24b13 29l8 29t13
+8r20 A{3R9} 10|24b20 26r20 26r32 27r20 27r32 28r20 28r32
+8r23 B{3R9} 10|24b23 26r26 26r38 27r26 27r38 28r26 28r38
+9V13*Norm{2F9} 9>19 10|31b13 35l8 35t12 38s16
+9r19 A{3R9} 10|31b19 34r31 34r34
+10V13*Unit{3R9} 10>19 10|37b13 46l8 46t12
+10r19 A{3R9} 10|37b18 38r21 44r23
+X 10 vec3.adb
+38f7 N{9|2F9} 41r10 44r32
+

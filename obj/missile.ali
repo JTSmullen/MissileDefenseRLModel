@@ -1,0 +1,113 @@
+V "GNAT Lib v13"
+A -gnatA
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_FLOATING_POINT
+RV NO_DEFAULT_INITIALIZATION
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U missile%b		missile.adb		2fb7c143 OO PK
+W ada%s			ada.ads			ada.ali
+W ada.numerics%s	a-numeri.ads		a-numeri.ali
+W ada.numerics.elementary_functions%s  a-nuelfu.ads  a-nuelfu.ali
+W ada.numerics.float_random%s  a-nuflra.adb	a-nuflra.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W vec3%s		vec3.adb		vec3.ali
+
+U missile%s		missile.ads		c5e95ca4 EE NE OO PK
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W vec3%s		vec3.adb		vec3.ali
+
+D ada.ads		20240521074738 76789da1 ada%s
+D a-except.ads		20240521074738 2a7d8d70 ada.exceptions%s
+D a-numeri.ads		20240521074738 84bea7a3 ada.numerics%s
+D a-nuelfu.ads		20240521074738 dc1b3a37 ada.numerics.elementary_functions%s
+D a-nuflra.ads		20240521074738 4056ab7a ada.numerics.float_random%s
+D a-ngelfu.ads		20240521074738 58d8ffc8 ada.numerics.generic_elementary_functions%s
+D a-string.ads		20240521074738 90ac6797 ada.strings%s
+D a-sttebu.ads		20240521074738 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240521074738 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240521074738 9eaa38c6 ada.tags%s
+D a-unccon.ads		20240521074738 0e9b276f ada.unchecked_conversion%s
+D interfac.ads		20240521074738 15f799c2 interfaces%s
+D missile.ads		20251209212154 cbca44cd missile%s
+D missile.adb		20251210220553 76130caa missile%b
+D system.ads		20240521074738 426dafb8 system%s
+D s-exctab.ads		20240521074738 91bef6ef system.exception_table%s
+D s-parame.ads		20240904144414 1f39ba92 system.parameters%s
+D s-rannum.ads		20240521074738 95815eca system.random_numbers%s
+D s-secsta.ads		20240521074738 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240521074738 df77073e system.soft_links%s
+D s-stache.ads		20240521074738 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240521074738 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240521074738 ab5468e4 system.storage_elements%s
+D s-stoele.adb		20240521074738 8f5a9db6 system.storage_elements%b
+D s-traent.ads		20240521074738 c81cbf8c system.traceback_entries%s
+D vec3.ads		20251209205954 0e231869 vec3%s
+G a e
+G c Z s b [init missile 15 14 none]
+G c Z s b [update missile 16 14 none]
+G c Z s s [stateIP missile 9 9 none]
+G c Z b b [rf missile 9 13 none]
+G r c none [init missile 15 14 none] [unit vec3 10 13 none]
+G r c none [init missile 15 14 none] [scale vec3 6 13 none]
+G r c none [update missile 16 14 none] [scale vec3 6 13 none]
+G r c none [update missile 16 14 none] [add vec3 4 13 none]
+X 1 ada.ads
+16K9*Ada 20e8 14|1r6 1r37 2r6 2r45
+X 3 a-numeri.ads
+16K13*Numerics 35e17 14|1r10 1r41 2r10 2r49
+X 4 a-nuelfu.ads
+18K22*Elementary_Functions[6|39] 14|2w19 2r58
+X 5 a-nuflra.ads
+41K22*Float_Random 74e30 14|1w19 1r50
+47R9*Generator<18|65R9> 14|7r10
+49F12*Uniformly_Distributed{float}
+51V13*Random{49F12}<18|73p13> 14|11s51
+53U14*Reset<18|103p14> 14|56s4
+X 6 a-ngelfu.ads
+95V13*Sin{float} 14|42s36[4|18] 44s36[4|18]
+105V13*Cos{float} 14|43s36[4|18]
+X 13 missile.ads
+3K9*Missile 18l5 18e12 14|5b14 57l5 57t12
+5f4*Max_Init_Range{26|2F9} 14|31r27
+7E9*Missile_Type 7e56 12r14
+7n26*Ballistic{7E9} 14|20r20 45r15
+7n37*Cruise{7E9} 14|23r20 47r15
+7n45*Hypersonic{7E9} 14|26r20 39r15
+9R9*State 13e14 15r27 16r32 14|14r27 35r32
+10r7*Pos{26|3R9} 14|31m9 32r35 52m9 52r22
+11r7*Vel{26|3R9} 14|32m9 51m9 51r22 52r35
+12e7*Kind{7E9} 14|20m12 23m12 26m12 38r14
+15U14*Init 15<19 14|14b14 33l8 33t12
+15r19 S{9R9} 14|14b19 20m10 23m10 26m10 31m7 32m7 32r33
+16U14*Update 16=21 16>39 16>52 14|35b14 53l8 53t14
+16r21 S{9R9} 14|35b21 38r12 51m7 51r20 52m7 52r20 52r33
+16f39 Dt{26|2F9} 14|35b39 51r38 52r40
+16i52 Step{integer} 14|35b47 42r46 43r46 44r46
+X 14 missile.adb
+7r4 Gen{5|47R9} 11r58 56r10
+9V13 RF{26|2F9} 9b13 9>16 9>19 12l8 12t10 15s16 21s19 24s19 27s19 30s25 30s45
+. 30s65
+9f16 L{26|2F9} 11r22 11r45
+9f19 H{26|2F9} 11r34
+15f7 R{26|2F9} 19r10 22r13
+16f7 Speed{26|2F9} 21m10 24m10 27m10 32r48
+17r7 Dir{26|3R9} 30m7 31r22
+36r7 Lat{26|3R9} 42m13 46m13 48m13 51r33
+X 26 vec3.ads
+1K9*Vec3 13|1w6 5r30 10r13 11r13 16r44 14|3w6 3r16 17r13 36r13 26|11e9
+2F9*F<short_float> 13|5r35 16r49 14|9r23 9r33 11r14 15r11 16r15 35r44 42r27
+. 43r27 44r27
+3R9*Vec3 13|10r18 11r18 14|17r18 36r18 26|3e47
+3f24*X{2F9} 14|30m20 36m27 42m22 46m21 48m21
+3f27*Y{2F9} 14|30m40 36m37 43m22 46m31 48m31
+3f30*Z{2F9} 14|30m60 36m47 44m22 46m41 48m41
+4V13*Add{3R9} 14|51s16 52s16
+6V13*Scale{3R9} 14|31s16 32s16 32s27 51s27 52s27
+10V13*Unit{3R9} 14|30s14 32s22
+

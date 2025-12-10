@@ -1,0 +1,116 @@
+V "GNAT Lib v13"
+A -gnatA
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_FLOATING_POINT
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U classifier%b		classifier.adb		bfca7f56 NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.numerics%s	a-numeri.ads		a-numeri.ali
+W ada.numerics.elementary_functions%s  a-nuelfu.ads  a-nuelfu.ali
+W missile%s		missile.adb		missile.ali
+W vec3%s		vec3.adb		vec3.ali
+
+U classifier%s		classifier.ads		232689a5 EE NE OO PK
+W missile%s		missile.adb		missile.ali
+W vec3%s		vec3.adb		vec3.ali
+
+D ada.ads		20240521074738 76789da1 ada%s
+D a-numeri.ads		20240521074738 84bea7a3 ada.numerics%s
+D a-nuelfu.ads		20240521074738 dc1b3a37 ada.numerics.elementary_functions%s
+D a-ngelfu.ads		20240521074738 58d8ffc8 ada.numerics.generic_elementary_functions%s
+D a-unccon.ads		20240521074738 0e9b276f ada.unchecked_conversion%s
+D classifier.ads	20251210025759 e6cfd501 classifier%s
+D classifier.adb	20251210032736 40f7ccc4 classifier%b
+D missile.ads		20251209212154 cbca44cd missile%s
+D system.ads		20240521074738 426dafb8 system%s
+D s-exctab.ads		20240521074738 91bef6ef system.exception_table%s
+D s-stalib.ads		20240521074738 1c9580f6 system.standard_library%s
+D vec3.ads		20251209205954 0e231869 vec3%s
+G a e
+G c Z s b [init classifier 18 14 none]
+G c Z s b [predict classifier 20 14 none]
+G c Z s b [train_step classifier 25 14 none]
+G c Z s b [extract_features classifier 31 13 none]
+G c Z s s [Tfeature_vectorBIP classifier 10 4 none]
+G c Z s s [Tlogit_vectorBIP classifier 11 4 none]
+G c Z s s [Tweight_matrixBIP classifier 12 4 none]
+G c Z s s [modelIP classifier 14 9 none]
+G c Z b b [softmax classifier 44 14 none]
+G r c none [extract_features classifier 31 13 none] [norm vec3 9 13 none]
+X 1 ada.ads
+16K9*Ada 20e8 7|3r6 4r5
+X 2 a-numeri.ads
+16K13*Numerics 35e17 7|3r10 4r9
+X 3 a-nuelfu.ads
+18K22*Elementary_Functions[4|39] 7|3w19 4r18
+X 4 a-ngelfu.ads
+84V13*Exp{float} 7|54s17[3|18]
+X 6 classifier.ads
+4K9*Classifier 33l5 33e15 7|8b14 118l5 118t15
+7N4*Num_Classes 11r39 12r39 7|37r21 72r21 81r21 97r21 106r21
+8N4*Feature_Dim 10r39 12r57 7|38r24 74r24 99r24 111r27
+10A9*Feature_Vector(12|2F9)<integer> 22r14 27r19 31r56 7|10r56 11r11 66r43
+. 91r19
+11A9*Logit_Vector(12|2F9)<integer> 7|44r29 44r54 67r14 68r14 94r11 95r11
+12A9*Weight_Matrix(12|2F9)<integer><integer> 15r11
+14R9*Model 16e14 18r27 21r14 26r23 7|35r27 66r29 90r23
+15a7*W{12A9} 7|39m15 75r30 100r30 112m18 112r30
+18U14*Init 18<19 7|35b14 42l8 42t12
+18r19 M{14R9} 7|35b19 39m13
+20U14*Predict 21>7 22>7 23<7 7|66b14 87l8 87t15
+21r7 M{14R9} 7|66b22 75r28
+22a7 X{10A9} 7|66b36 75r39
+23i7 Class_Index{integer} 7|66b59 71m7 84m13
+25U14*Train_Step 26=7 27>7 28>7 29>7 7|89b14 116l8 116t18
+26r7 M{14R9} 7|90b7 100r28 112m16 112r28
+27a7 X{10A9} 7|91b7 100r39 112r50
+28i7 True_C{integer} 7|92b7 108r40
+29f7 LR{12|2F9} 7|93b7 112r39
+31V13*Extract_Features{10A9} 31>30 7|10b13 33l8 33t24
+31r30 M{8|9R9} 7|10b30 12r35 17r15 21r15
+X 7 classifier.adb
+11a7 X{6|10A9} 17m7 21m7 25m7 28m7 29m7 30m7 32r14
+12f7 Speed{12|2F9} 25r15
+37i11 c{integer} 39r17
+38i14 f{integer} 39r19
+44U14 Softmax 44b14 44>22 44<43 64l8 64t15 79s7 104s7
+44a22 Z{6|11A9} 49r16 50r19 50r57 53r16 54r27 61r16
+44a43 OutP{6|11A9} 55m10 62m10 62r21
+45f7 SumExp{float} 56m10 56r20 59r10 59m31 62r38
+46f7 Max_Val{float} 50r27 50m40 54r35
+47f7 Val{float} 54m10 55r28 56r29
+49i11 i{integer} 50r21 50r59
+53i11 i{integer} 54r29 55r15
+61i11 i{integer} 62r15 62r26
+67a7 Z{6|11A9} 73m10 75m13 75r21 79r15
+68a7 P{6|11A9} 79m18 82r13 83r21
+69f7 MaxP{12|2F9} 82r20 83m13
+72i11 c{integer} 73r12 75r15 75r23 75r32
+74i14 f{integer} 75r34 75r41
+81i11 c{integer} 82r15 83r23 84r28
+94a7 Z{6|11A9} 98m10 100m13 100r21 104r15
+95a7 P{6|11A9} 104m18 109r32
+97i11 c{integer} 98r12 100r15 100r23 100r32
+99i14 f{integer} 100r34 100r41
+106i11 c{integer} 108r36 109r34 112r20 112r32
+108f13 Target{12|2F9} 109r39
+109f13 Err{12|2F9} 112r44
+111i17 f{integer} 112r22 112r34 112r52
+X 8 missile.ads
+3K9*Missile 6|2w6 31r34 7|2w6 10r34 8|18e12
+9R9*State 6|31r42 7|10r42 8|13e14
+10r7*Pos{12|3R9} 7|21r17
+11r7*Vel{12|3R9} 7|12r37 17r17
+X 12 vec3.ads
+1K9*Vec3 6|1w6 10r55 11r55 12r73 29r19 7|1w6 6r10 12r15 12r25 39r25 55r21
+. 62r31 69r14 69r24 73r18 93r19 98r18 108r22 108r56 108r73 109r22 12|11e9
+2F9*F<short_float> 6|10r60 11r60 12r78 29r24 7|6r15 12r20 39r30 55r26 62r36
+. 69r19 69r29 73r23 93r24 98r23 108r27 108r61 108r78 109r27
+3f30*Z{2F9} 7|17r21 21r21
+9V13*Norm{2F9} 7|12s30
+

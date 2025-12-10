@@ -1,0 +1,265 @@
+V "GNAT Lib v13"
+M P W=b
+A -gnatA
+A -mtune=generic
+A -march=x86-64
+P SS ZX
+
+RN
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_ENUMERATION_MAPS
+RV NO_FLOATING_POINT
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U main%b		main.adb		df54f31c NE OO SU
+W ada%s			ada.ads			ada.ali
+W ada.numerics%s	a-numeri.ads		a-numeri.ali
+W ada.numerics.elementary_functions%s  a-nuelfu.ads  a-nuelfu.ali
+W ada.real_time%s	a-reatim.adb		a-reatim.ali
+W ada.strings%s		a-string.ads		a-string.ali
+W ada.strings.fixed%s	a-strfix.adb		a-strfix.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W apn%s			apn.adb			apn.ali
+W classifier%s		classifier.adb		classifier.ali
+W interceptor%s		interceptor.adb		interceptor.ali
+W missile%s		missile.adb		missile.ali
+W rl%s			rl.adb			rl.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_6%s	s-conca6.adb		s-conca6.ali
+Z system.concat_7%s	s-conca7.adb		s-conca7.ali
+Z system.img_flt%s	s-imgflt.ads		s-imgflt.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+W vec3%s		vec3.adb		vec3.ali
+
+D ada.ads		20240521074738 76789da1 ada%s
+D a-assert.ads		20240521074737 ba465f5c ada.assertions%s
+D a-charac.ads		20240521074737 2d3ec45b ada.characters%s
+D a-chlat1.ads		20240521074737 e0d72e76 ada.characters.latin_1%s
+D a-except.ads		20240521074738 2a7d8d70 ada.exceptions%s
+D a-ioexce.ads		20240521074738 40018c65 ada.io_exceptions%s
+D a-numeri.ads		20240521074738 84bea7a3 ada.numerics%s
+D a-nubinu.ads		20240521074738 93f1f3d1 ada.numerics.big_numbers%s
+D a-nbnbig.ads		20240521074738 711e0174 ada.numerics.big_numbers.big_integers_ghost%s
+D a-nuelfu.ads		20240521074738 dc1b3a37 ada.numerics.elementary_functions%s
+D a-ngelfu.ads		20240521074738 58d8ffc8 ada.numerics.generic_elementary_functions%s
+D a-reatim.ads		20240521074737 b89a10c3 ada.real_time%s
+D a-stream.ads		20240521074738 119b8fb3 ada.streams%s
+D a-string.ads		20240521074738 90ac6797 ada.strings%s
+D a-strfix.ads		20240521074738 d8832344 ada.strings.fixed%s
+D a-strmap.ads		20240521074738 ed8acfdb ada.strings.maps%s
+D a-strsea.ads		20240521074738 2d394feb ada.strings.search%s
+D a-sttebu.ads		20240521074738 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240521074738 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240521074738 9eaa38c6 ada.tags%s
+D a-textio.ads		20240521074738 5c2c6153 ada.text_io%s
+D a-unccon.ads		20240521074738 0e9b276f ada.unchecked_conversion%s
+D apn.ads		20251210030633 868265c1 apn%s
+D classifier.ads	20251210025759 e6cfd501 classifier%s
+D interceptor.ads	20251210030114 4da79264 interceptor%s
+D interfac.ads		20240521074738 15f799c2 interfaces%s
+D i-c.ads		20240521074738 5c5a6c17 interfaces.c%s
+D i-cstrea.ads		20240521074738 e53d8b8e interfaces.c_streams%s
+D main.adb		20251210221420 a8b4248f main%b
+D missile.ads		20251209212154 cbca44cd missile%s
+D rl.ads		20251209211622 ef61a6e7 rl%s
+D system.ads		20240521074738 426dafb8 system%s
+D s-atacco.ads		20240521074738 903317eb system.address_to_access_conversions%s
+D s-assert.ads		20240521074738 9c4520c7 system.assertions%s
+D s-c_time.ads		20240904144414 535885c5 system.c_time%s
+D s-casuti.ads		20240521074738 cf13d755 system.case_util%s
+D s-conca2.ads		20240521074738 b5fb73f7 system.concat_2%s
+D s-conca3.ads		20240521074738 8a7a19a2 system.concat_3%s
+D s-conca6.ads		20240521074738 8252f108 system.concat_6%s
+D s-conca7.ads		20240521074738 09fd419f system.concat_7%s
+D s-crtl.ads		20240521074738 8a0692f8 system.crtl%s
+D s-exctab.ads		20240521074738 91bef6ef system.exception_table%s
+D s-ficobl.ads		20240521074738 dc5161d4 system.file_control_block%s
+D s-imagei.ads		20240521074738 c707dfd0 system.image_i%s
+D s-imager.ads		20240521074738 45c7157d system.image_r%s
+D s-imageu.ads		20240521074738 631c6ed0 system.image_u%s
+D s-imgflt.ads		20240521074738 d12816b5 system.img_flt%s
+D s-imgint.ads		20240521074738 d4a52a9b system.img_int%s
+D s-imguns.ads		20240521074738 7867236f system.img_uns%s
+D s-linux.ads		20240904144414 96312dab system.linux%s
+D s-multip.ads		20240521074738 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20240904144414 ece202eb system.os_constants%s
+D s-osinte.ads		20240904144414 a8f58951 system.os_interface%s
+D s-parame.ads		20240904144414 1f39ba92 system.parameters%s
+D s-powflt.ads		20240521074738 a51ab9b8 system.powten_flt%s
+D s-putima.ads		20240521074738 17291fe4 system.put_images%s
+D s-secsta.ads		20240521074738 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240521074738 df77073e system.soft_links%s
+D s-stache.ads		20240521074738 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20240521074738 5be75682 system.stack_usage%s
+D s-stalib.ads		20240521074738 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240521074738 ab5468e4 system.storage_elements%s
+D s-stoele.adb		20240521074738 8f5a9db6 system.storage_elements%b
+D s-tasinf.ads		20240521074737 528dde74 system.task_info%s
+D s-taspri.ads		20240521074737 4ec891e7 system.task_primitives%s
+D s-taprop.ads		20240521074737 6eefbe12 system.task_primitives.operations%s
+D s-taskin.ads		20240521074737 0ec7ab0b system.tasking%s
+D s-traent.ads		20240521074738 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240521074738 fa2a7f59 system.unsigned_types%s
+D s-valint.ads		20240521074738 1f610d7a system.val_int%s
+D s-valuns.ads		20240521074738 e8a1f424 system.val_uns%s
+D s-valuti.ads		20240521074738 fcd603d8 system.val_util%s
+D s-valuei.ads		20240521074738 11081e09 system.value_i%s
+D s-vaispe.ads		20240521074738 44130d39 system.value_i_spec%s
+D s-valueu.ads		20240521074738 18770347 system.value_u%s
+D s-vauspe.ads		20240521074738 a67b2f28 system.value_u_spec%s
+D s-wchcon.ads		20240521074738 d9032363 system.wch_con%s
+D s-widuns.ads		20240521074738 866a5800 system.wid_uns%s
+D s-widthu.ads		20240521074738 b32f15e2 system.width_u%s
+D vec3.ads		20251209205954 0e231869 vec3%s
+G a e
+G c Z b b [main standard 13 11 none]
+G r c none [main standard 13 11 none] [init rl 11 14 none]
+G r c none [main standard 13 11 none] [init classifier 18 14 none]
+G r c none [main standard 13 11 none] [init missile 15 14 none]
+G r c none [main standard 13 11 none] [update missile 16 14 none]
+G r c none [main standard 13 11 none] [extract_features classifier 31 13 none]
+G r c none [main standard 13 11 none] [predict classifier 20 14 none]
+G r c none [main standard 13 11 none] [norm vec3 9 13 none]
+G r c none [main standard 13 11 none] [select_action rl 14 14 none]
+G r c none [main standard 13 11 none] [init interceptor 16 14 none]
+G r c none [main standard 13 11 none] [sub vec3 5 13 none]
+G r c none [main standard 13 11 none] [compute apn 9 14 none]
+G r c none [main standard 13 11 none] [update interceptor 17 14 none]
+G r c none [main standard 13 11 none] [train_step classifier 25 14 none]
+G r c none [main standard 13 11 none] [update_q rl 17 14 none]
+G r c none [main standard 13 11 none] [best_action rl 20 14 none]
+X 1 ada.ads
+16K9*Ada 20e8 29|1r6 1r23 2r6 2r25 3r6 3r23 4r6 4r29 11r6 11r45
+X 7 a-numeri.ads
+16K13*Numerics 35e17 29|11r10 11r49
+X 10 a-nuelfu.ads
+18K22*Elementary_Functions[11|39] 29|11w19 11r58
+X 12 a-reatim.ads
+39K13*Real_Time 186e18 29|2w10 2r29
+X 14 a-string.ads
+16K13*Strings 35e16 29|3w10 3r27 4r10 4r33
+33n37*Both{33E9} 29|54r46 151r78 152r76
+X 15 a-strfix.ads
+49K21*Fixed 1433e22 29|4w18 4r41
+1156V13*Trim{string} 29|54s14 151s29 152s29
+1158e7 Side{14|33E9} 29|54r38 151r70 152r68
+X 21 a-textio.ads
+58K13*Text_IO 787e16 29|1w10 1r27
+66P9*File_Type 29|44r15 49r20
+68n32*Out_File{68E9} 29|149r32 163r24
+98U14*Create 29|149s10 163s7
+130U14*Close 29|154s10 224s7
+512U14*Put 29|151s10 152s10 197s13 198s13 199s13 200s13 202s13 203s13 205s13
+555U14*Put_Line 29|150s10 153s10 165s7 208s16 212s16
+566U14*Put_Line 29|63s7 64s7 65s7 139s13 147s10 156s10 159s7 160s7 161s7
+. 219s10 226s4
+X 23 apn.ads
+5K9*APN 13e8 29|8w6 8r15 105r13 190r13
+9U14*Compute 29|105s17 190s17
+X 24 classifier.ads
+4K9*Classifier 33e15 29|9w6 9r22 28r15 60r13 62r7 76r22 77r10 131r13 177r22
+. 178r10
+10A9*Feature_Vector(80|2F9)<integer> 29|28r26
+14R9*Model 16e14 29|60r24
+18U14*Init 29|62s18
+20U14*Predict 29|77s21 178s21
+25U14*Train_Step 29|131s24
+31V13*Extract_Features{10A9} 29|76s33 177s33
+X 25 interceptor.ads
+3K9*Interceptor 18e16 29|7w6 7r23 26r8 90r18 107r13 182r18 192r13
+4E9*Interceptor_Type 4e52 29|90r30 182r30 200r27 221r28
+6R9*State 14e14 29|26r20
+7r7*Pos{80|3R9} 29|99r41 109r47 184r40 194r47 203r35 203r58 203r81
+9e7*Kind{4E9} 29|200r52 221r53
+16U14*Init 29|90s10 182s10
+17U14*Update 29|107s25 192s25
+X 29 main.adb
+13U11*Main 13b11 227l5 227t9
+14i4 Hz_Sim{integer} 15r51
+15f4 Dt{80|2F9} 73r23 106r23 107r40 174r23 191r23 192r40
+16i4 Max_Episodes{integer} 67r22
+17i4 Max_Steps{integer} 103r28 188r27
+18i4 Burn_In_Steps{integer} 71r24 103r40 172r24
+19f4 Intercept_Radius{80|2F9} 112r32 207r32
+21f4 Eps{80|2F9} 83r49 85r13 136r13 136m32 136r39 141r40
+22f4 Eps_Decay{80|2F9} 136r45
+23f4 Eps_Min{80|2F9} 136r19
+25r4 M{30|9R9} 68m15 73m20 73r20 76r50 79r37 82r40 99r32 105r28 106m20 106r20
+. 109r38 131r67 168m15 174m20 174r20 177r50 179r40 184r31 190r28 191m20 191r20
+. 194r38 199r46 202r33 202r56 202r79 220r45
+26r4 I{25|6R9} 90m15 99r39 105r25 107m32 107r32 109r45 182m15 184r38 190r25
+. 192m32 192r32 194r45 200r50 203r33 203r56 203r79 221r51
+27r4 Cmd{80|3R9} 105m31 107r35 190m31 192r35
+28a4 Features{24|10A9} 76m10 77r34 131r40 177m10 178r34
+30i4 Pred{integer} 77m44 79r13 83r27 86r16 87r16 134r22 178m44 180r25
+31i4 Chosen_Action{integer} 83m54 86r29 86m52 87r29 87m52 90r51 92r15 134r44
+. 180m47 182r51
+33f4 Reward{80|2F9} 113m16 114r53 121m13 123r50
+34f4 Recorded_Reward{80|2F9} 93m23 94m23 95m23 96m28 114m16 114r35 123m13
+. 123r32 127m13 127r32 134r59 140r56
+36i4 Current_Step{integer} 69m10 72m13 72r29 73r27 104m13 104r29 106r27 169m10
+. 173m13 173r29 174r27 189m13 189r29 191r27
+37f4 Dist_Current{80|2F9} 109m13 110r16 110r57 112r16 119r16 121r36 122r26
+. 194m13 205r33 207r16 215r16 215r57 216r16
+38f4 Dist_Prev{80|2F9} 99m10 100r23 121r24 122m13
+39f4 Min_Dist{80|2F9} 100m10 110r31 110m45 119r31 184m10 215r31 215m45 216r31
+40b4 Did_Hit{boolean} 101m10 115m16 126r17 185m10 209m16
+41f4 Decision_Range{80|2F9} 82m10 83r33 134r28 179m10 180r31
+44p4 Log_File{21|66P9} 163m14 163r14 165r16 197r17 198r17 199r17 200r17 202r17
+. 203r17 205r17 208r25 212r25 224m13 224r13
+45i4 Num_Demos{integer} 167r24
+46i4 Correct_Predictions{integer} 80m13 80r36 146r29 151r48
+47i4 Total_Predictions{integer} 78m10 78r31 145r10 146r59 152r48
+48f4 Accuracy{80|2F9} 146m10 147r51 153r40
+49p4 Accuracy_File{21|66P9} 149m17 149r17 150r19 151r14 152r14 153r19 154m16
+. 154r16
+52V13 CSV_F{string} 52b13 52>19 55l8 55t13 141s34 147s45 153s34 202s27 202s50
+. 202s73 203s27 203s50 203s73 205s27
+52f19 Num{80|2F9} 54r32
+60r7 Cls{24|14R9} 62m23 77r29 131m35 131r35 178r29
+67i11 ep{integer} 138r13 139r44
+71i14 k{integer}
+103i14 step{integer}
+130i14 k{integer}
+167i11 demo{integer} 197r41 219r49
+172i14 k{integer}
+188i14 step{integer} 198r41
+X 30 missile.ads
+3K9*Missile 29|6w6 6r19 25r8 30|18e12
+7E9*Missile_Type 29|79r20 131r50 199r27 220r26 30|7e56
+9R9*State 29|25r16 30|13e14
+10r7*Pos{80|3R9} 29|82r42 99r34 109r40 179r42 184r33 194r40 202r35 202r58
+. 202r81
+12e7*Kind{7E9} 29|79r39 131r69 199r48 220r47
+15U14*Init 29|68s10 168s10
+16U14*Update 29|73s13 106s13 174s13 191s13
+X 31 rl.ads
+6K9*RL 29|10w6 10r14 58r4 83r10 134r10 180r10 31|21e7
+11U14*Init 29|58s7
+14U14*Select_Action 29|83s13
+17U14*Update_Q 29|134s13
+20U14*Best_Action 29|180s13
+X 60 s-stausa.ads
+207U14*Initialize 208i<c,__gnat_stack_usage_initialize>22
+272U14*Output_Results 276i<c,__gnat_stack_usage_output_results>22
+X 80 vec3.ads
+1K9*Vec3 29|5w6 5r16 15r28 15r44 19r32 21r16 22r25 23r25 27r10 33r13 34r22
+. 37r19 38r19 39r19 41r21 48r15 52r25 54r19 82r28 146r22 146r52 179r28 80|11e9
+2F9*F<short_float> 29|15r33 15r49 19r37 21r21 22r30 23r30 33r18 34r27 37r24
+. 38r24 39r24 41r26 48r20 52r30 54r24 82r33 146r27 146r57 179r33
+3R9*Vec3 29|27r15 80|3e47
+3f24*X{2F9} 29|202r39 203r39
+3f27*Y{2F9} 29|202r62 203r62
+3f30*Z{2F9} 29|202r85 203r85
+5V13*Sub{3R9} 29|99s28 109s34 184s27 194s34
+9V13*Norm{2F9} 29|82s35 99s23 109s29 179s35 184s22 194s29
+

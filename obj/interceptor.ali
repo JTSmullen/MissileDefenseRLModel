@@ -1,0 +1,68 @@
+V "GNAT Lib v13"
+A -gnatA
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_FLOATING_POINT
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U interceptor%b		interceptor.adb		9e6ade41 NE OO PK
+
+U interceptor%s		interceptor.ads		43848a0d EE NE OO PK
+W vec3%s		vec3.adb		vec3.ali
+
+D interceptor.ads	20251210030114 4da79264 interceptor%s
+D interceptor.adb	20251210221109 d3cd4c25 interceptor%b
+D system.ads		20240521074738 426dafb8 system%s
+D vec3.ads		20251209205954 0e231869 vec3%s
+G a e
+G c Z s b [init interceptor 16 14 none]
+G c Z s b [update interceptor 17 14 none]
+G c Z s s [stateIP interceptor 6 9 none]
+G r c none [update interceptor 17 14 none] [norm vec3 9 13 none]
+G r c none [update interceptor 17 14 none] [unit vec3 10 13 none]
+G r c none [update interceptor 17 14 none] [scale vec3 6 13 none]
+G r c none [update interceptor 17 14 none] [add vec3 4 13 none]
+X 1 interceptor.ads
+3K9*Interceptor 18l5 18e16 2|1b14 70l5 70t16
+4E9*Interceptor_Type 4e52 9r20 16r41 2|3r41
+4n30*Standard{4E9} 2|11r15
+4n40*Fast{4E9} 2|18r15
+4n46*Agile{4E9} 2|25r15
+6R9*State 14e14 16r27 17r32 2|3r27 33r32
+7r7*Pos{4|3R9} 2|5m9 68m9 68r22
+8r7*Vel{4|3R9} 2|12m15 19m15 26m15 34r35 50m18 50r31 53r30 54m18 54r31 58m12
+. 58r27 67m9 67r22 68r35
+9e7*Kind{4E9} 2|7m9
+10f7*Max_Speed{4|2F9} 2|13m15 20m15 27m15 42r31
+11f7*Max_G{4|2F9} 2|14m15 21m15 28m15 61r24 62r42
+12f7*Fuel{4|2F9} 2|15m15 22m15 29m15 41r27
+13f7*Time_Alive{4|2F9} 2|6m9 39m9 39r25 41r12
+16U14*Init 16<19 16>34 2|3b14 31l8 31t12
+16r19 S{6R9} 2|3b19 5m7 6m7 7m7 12m13 13m13 14m13 15m13 19m13 20m13 21m13
+. 22m13 26m13 27m13 28m13 29m13
+16e34 Kind{4E9} 2|3b34 7r17 9r12
+17U14*Update 17=21 17>39 17>56 2|33b14 69l8 69t14
+17r21 S{6R9} 2|33b21 34r33 39m7 39r23 41r10 41r25 42r29 50m16 50r29 53r28
+. 54m16 54r29 58m10 58r25 61r22 62r40 67m7 67r20 68m7 68r20 68r33
+17r39 Cmd{4|3R9} 2|33b39 45r24 46r38 61r15 62r34 64r23
+17f56 Dt{4|2F9} 2|33b56 39r38 50r62 54r55 67r44 68r40
+X 2 interceptor.adb
+34f7 Current_Speed{4|2F9} 42r13 44r16
+35r7 Dir{4|3R9} 53m16 54r42
+36r7 Accel_Cmd{4|3R9} 62m10 64m10 67r33
+37r7 Launch_Dir{4|3R9} 46m19 48m19 50r42
+X 4 vec3.ads
+1K9*Vec3 1|1w6 1r16 7r20 8r20 17r45 2|33r45 35r23 36r23 37r23 4|11e9
+2F9*F<short_float> 1|10r20 11r20 12r20 13r20 17r61 2|33r61 34r23
+3R9*Vec3 1|7r25 8r25 17r50 2|33r50 35r28 36r28 37r28 4|3e47
+3f24*X{2F9} 2|5m17 12m23 19m23 26m23
+3f27*Y{2F9} 2|5m27 12m33 19m33 26m33
+3f30*Z{2F9} 2|5m37 12m43 19m43 26m43
+4V13*Add{3R9} 2|50s25 54s25 67s16 68s16
+6V13*Scale{3R9} 2|50s36 54s36 58s19 62s23 67s27 68s27
+9V13*Norm{2F9} 2|34s28 45s19 61s10
+10V13*Unit{3R9} 2|46s33 53s23 62s29
+

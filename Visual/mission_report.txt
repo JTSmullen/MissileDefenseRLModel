@@ -1,0 +1,22 @@
+=======================================================
+           MISSILE INTERCEPTION SYSTEM REPORT          
+=======================================================
+Total Simulations : 100
+Successful Hits   : 100
+Global Accuracy   : 100.00%
+Total Budget Used : $134,500
+Avg Cost per Shot : $1345.00
+-------------------------------------------------------
+PERFORMANCE BY TARGET TYPE:
+  > BALLISTIC    : 100.0% Accuracy (37/37)
+  > HYPERSONIC   : 100.0% Accuracy (35/35)
+  > CRUISE       : 100.0% Accuracy (28/28)
+-------------------------------------------------------
+TACTICAL DECISIONS (Matchup Matrix):
+Target       | Selected Interceptor | Count | Evaluation
+BALLISTIC    | AGILE                | 36    | OVERSPEND ($$$)
+BALLISTIC    | STANDARD             | 1     | OPTIMAL ($)
+CRUISE       | FAST                 | 28    | OPTIMAL ($)
+HYPERSONIC   | AGILE                | 5     | OPTIMAL ($)
+HYPERSONIC   | STANDARD             | 30    | CHEAP / RISKY
+=======================================================

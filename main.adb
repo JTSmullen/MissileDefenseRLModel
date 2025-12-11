@@ -47,6 +47,7 @@ procedure Main is
    Total_Predictions : Integer := 0;
    Accuracy : Vec3.F;
    Accuracy_File : File_Type;
+   Training_Log_File : File_Type;
 
    -- Helper to clean up Float strings for CSV
    function CSV_F(Num : Vec3.F) return String is
@@ -63,6 +64,9 @@ begin
       Put_Line("------------------------------------------------");
       Put_Line("PHASE 1: TRAINING AGENT (Please Wait...)");
       Put_Line("------------------------------------------------");
+
+      Create(Training_Log_File, Out_File, "training_log.csv");
+      Put_Line(Training_Log_File, "Episode,Reward,Epsilon,LearningRate");
 
       for ep in 1 .. Max_Episodes loop
          Init(M);
@@ -135,12 +139,20 @@ begin
 
          if Eps > Eps_Min then Eps := Eps * Eps_Decay; end if;
 
+         if ep mod 1 = 0 then
+             Put(Training_Log_File, Trim(Integer'Image(ep), Both) & ",");
+             Put(Training_Log_File, CSV_F(Recorded_Reward) & ",");
+             Put(Training_Log_File, CSV_F(Eps) & ",");
+             Put_Line(Training_Log_File, "0.6");
+         end if;
+
          if ep mod 1000 = 0 then
             Put_Line("Ep " & Integer'Image(ep) &
                      " | Rwd=" & Integer'Image(Integer(Recorded_Reward)) &
                      " | Eps=" & CSV_F(Eps));
          end if;
       end loop;
+      Close(Training_Log_File);
 
       if Total_Predictions > 0 then
          Accuracy := Vec3.F(Correct_Predictions) / Vec3.F(Total_Predictions) * 100.0;

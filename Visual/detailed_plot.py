@@ -2,7 +2,6 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d import Axes3D
 
-# Configuration
 INPUT_FILE = 'flight_data.csv'
 OUTPUT_FILE = 'detailed_10_intercepts.png'
 

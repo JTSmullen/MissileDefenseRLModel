@@ -13,7 +13,7 @@ with Ada.Numerics.Elementary_Functions; use Ada.Numerics.Elementary_Functions;
 procedure Main is
    Hz_Sim       : constant Integer := 200;
    Dt           : constant Vec3.F := 1.0 / Vec3.F(Hz_Sim);
-   Max_Episodes : constant Integer := 20000; -- Reduced slightly for speed, enough for convergence
+   Max_Episodes : constant Integer := 20000;
    Max_Steps    : constant Integer := 2000; 
    Burn_In_Steps : constant Integer := 150; 
    Intercept_Radius : constant Vec3.F := 15.0; 
@@ -42,7 +42,7 @@ procedure Main is
 
    -- FILE I/O VARIABLES
    Log_File : File_Type;
-   Num_Demos : constant Integer := 100; -- Generating 100 flights
+   Num_Demos : constant Integer := 100;
    Correct_Predictions : Integer := 0;
    Total_Predictions : Integer := 0;
    Accuracy : Vec3.F;
@@ -55,6 +55,7 @@ procedure Main is
       return Trim(Vec3.F'Image(Num), Side => Both);
    end CSV_F;
 
+-- This CSV and file things were AI generated
 begin
    RL.Init;
    declare
